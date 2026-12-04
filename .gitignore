@@ -1,0 +1,8 @@
+outputs/
+outputs_smoke/
+torch_home/
+stl10/
+__pycache__/
+*.pt
+report_prompt.md
+CMP722Assignment.pdf
